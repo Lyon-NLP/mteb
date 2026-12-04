@@ -1,0 +1,118 @@
+{
+    "test": {
+        "num_samples": 1088,
+        "samples_in_train": 0,
+        "text_statistics": {
+            "total_text_length": 1630774,
+            "min_text_length": 311,
+            "average_text_length": 1498.8731617647059,
+            "max_text_length": 6926,
+            "unique_texts": 1088
+        },
+        "image_statistics": null,
+        "audio_statistics": null,
+        "video_statistics": null,
+        "label_statistics": {
+            "min_labels_per_text": 1,
+            "average_label_per_text": 1.4338235294117647,
+            "max_labels_per_text": 5,
+            "unique_labels": 12,
+            "labels": {
+                "3": {
+                    "count": 148
+                },
+                "6": {
+                    "count": 159
+                },
+                "1": {
+                    "count": 222
+                },
+                "10": {
+                    "count": 103
+                },
+                "11": {
+                    "count": 179
+                },
+                "9": {
+                    "count": 157
+                },
+                "7": {
+                    "count": 65
+                },
+                "5": {
+                    "count": 50
+                },
+                "0": {
+                    "count": 86
+                },
+                "8": {
+                    "count": 254
+                },
+                "2": {
+                    "count": 67
+                },
+                "4": {
+                    "count": 70
+                }
+            }
+        }
+    },
+    "train": {
+        "num_samples": 1514,
+        "samples_in_train": null,
+        "text_statistics": {
+            "total_text_length": 2280113,
+            "min_text_length": 179,
+            "average_text_length": 1506.0191545574637,
+            "max_text_length": 8571,
+            "unique_texts": 1514
+        },
+        "image_statistics": null,
+        "audio_statistics": null,
+        "video_statistics": null,
+        "label_statistics": {
+            "min_labels_per_text": 1,
+            "average_label_per_text": 1.393659180977543,
+            "max_labels_per_text": 5,
+            "unique_labels": 12,
+            "labels": {
+                "11": {
+                    "count": 255
+                },
+                "4": {
+                    "count": 106
+                },
+                "8": {
+                    "count": 320
+                },
+                "3": {
+                    "count": 217
+                },
+                "6": {
+                    "count": 207
+                },
+                "0": {
+                    "count": 115
+                },
+                "9": {
+                    "count": 223
+                },
+                "1": {
+                    "count": 317
+                },
+                "7": {
+                    "count": 94
+                },
+                "5": {
+                    "count": 68
+                },
+                "10": {
+                    "count": 112
+                },
+                "2": {
+                    "count": 76
+                }
+            }
+        }
+    }
+}

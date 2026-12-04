@@ -1,4 +1,5 @@
 from .eng import *
+from .fra import *
 from .ita import *
 from .kor import *
 from .mlt import *

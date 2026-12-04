@@ -1,0 +1,100 @@
+{
+    "test": {
+        "num_samples": 800,
+        "samples_in_train": 0,
+        "text_statistics": {
+            "total_text_length": 91570,
+            "min_text_length": 5,
+            "average_text_length": 114.4625,
+            "max_text_length": 691,
+            "unique_texts": 798
+        },
+        "image_statistics": null,
+        "audio_statistics": null,
+        "video_statistics": null,
+        "label_statistics": {
+            "min_labels_per_text": 1,
+            "average_label_per_text": 1.0,
+            "max_labels_per_text": 1,
+            "unique_labels": 9,
+            "labels": {
+                "1": {
+                    "count": 130
+                },
+                "0": {
+                    "count": 129
+                },
+                "2": {
+                    "count": 121
+                },
+                "5": {
+                    "count": 21
+                },
+                "3": {
+                    "count": 115
+                },
+                "4": {
+                    "count": 81
+                },
+                "8": {
+                    "count": 177
+                },
+                "6": {
+                    "count": 12
+                },
+                "7": {
+                    "count": 14
+                }
+            }
+        }
+    },
+    "train": {
+        "num_samples": 3060,
+        "samples_in_train": null,
+        "text_statistics": {
+            "total_text_length": 343333,
+            "min_text_length": 5,
+            "average_text_length": 112.20032679738561,
+            "max_text_length": 482,
+            "unique_texts": 3051
+        },
+        "image_statistics": null,
+        "audio_statistics": null,
+        "video_statistics": null,
+        "label_statistics": {
+            "min_labels_per_text": 1,
+            "average_label_per_text": 1.0,
+            "max_labels_per_text": 1,
+            "unique_labels": 9,
+            "labels": {
+                "8": {
+                    "count": 660
+                },
+                "5": {
+                    "count": 75
+                },
+                "3": {
+                    "count": 413
+                },
+                "0": {
+                    "count": 722
+                },
+                "1": {
+                    "count": 507
+                },
+                "4": {
+                    "count": 220
+                },
+                "2": {
+                    "count": 380
+                },
+                "6": {
+                    "count": 39
+                },
+                "7": {
+                    "count": 44
+                }
+            }
+        }
+    }
+}

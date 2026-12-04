@@ -690,6 +690,91 @@ MTEB_FRA = Benchmark(
     contacts=["imenelydiaker"],
 )
 
+MTEB_FRA_V2 = Benchmark(
+    name="MTEB(fra, v2)",
+    display_name="French v2",
+    icon="https://github.com/lipis/flag-icons/raw/260c91531be024944c6514130c5defb2ebb02b7d/flags/4x3/fr.svg",
+    tasks=get_tasks(
+        languages=["fra"],
+        exclusive_language_filter=True,
+        modalities=["text"],
+        exclusive_modality_filter=True,
+        tasks=[
+            # Retrieval
+            "AlloprofRetrieval",
+            "BSARDRetrieval.v2",
+            "CassRapprochementsRetrieval",
+            "FQuADRetrieval",
+            "MELOOccupationRetrieval",
+            "MIRACLRetrievalHardNegatives.v2",
+            "MKQARetrieval",
+            "MintakaRetrieval",
+            "MultiLongDocRetrieval",
+            "MultilingualNanoArguAnaRetrieval",
+            "MultilingualNanoClimateFeverRetrieval",
+            "MultilingualNanoDBPediaRetrieval",
+            "MultilingualNanoFiQA2018Retrieval",
+            "MultilingualNanoHotpotQARetrieval",
+            "MultilingualNanoMSMARCORetrieval",
+            "MultilingualNanoNFCorpusRetrieval",
+            "MultilingualNanoNQRetrieval",
+            "MultilingualNanoSCIDOCSRetrieval",
+            "MultilingualNanoSciFactRetrieval",
+            "MultilingualNanoTouche2020Retrieval",
+            "ServicePublicPassageRetrieval",
+            "WebFAQRetrieval",
+            "XPQARetrieval",
+            # Reranking
+            "AlloprofReranking",
+            "MIRACLReranking",
+            "XGlueWPRReranking",
+            # Classification
+            "AmazonReviewsClassification",
+            "CassChamberClassification",
+            "EmoTextToKidsEmotionClassification",
+            "EuroTenderCPVClassification",
+            "FrenchBookReviews.v2",
+            "MTOPIntentClassification",
+            "MasakhaNEWSClassification",
+            "MassiveIntentClassification",
+            "MassiveScenarioClassification",
+            "MediQAlSubjectClassification",
+            "MultiHateClassification",
+            "SIB200Classification.v3",
+            "SwissJudgementClassification",
+            "ToxiFrenchClassification",
+            "TweetSentimentClassification",
+            # Multilabel classification
+            "MORFITTMultilabelClassification",
+            # Clustering
+            "AlloProfClusteringP2P.v2",
+            "AlloProfClusteringS2S.v2",
+            "HALClusteringS2S.v2",
+            "HUMESIB200ClusteringS2S",
+            "MLSUMClusteringP2P.v2",
+            "MLSUMClusteringS2S.v2",
+            "MasakhaNEWSClusteringP2P",
+            "MasakhaNEWSClusteringS2S",
+            "SIB200ClusteringS2S",
+            # Pair classification
+            "AfriXNLI",
+            "PawsXPairClassification",
+            "XStance",
+            # STS
+            "HUMESTS22",
+            "STS22.v2",
+        ],
+    ),
+    description=(
+        "French text embedding quality across retrieval, reranking, classification, multilabel classification, "
+        "clustering, pair classification and semantic similarity. Extends MTEB(fra, v1) with the French subsets of "
+        "newer tasks and with new native French tasks on case law, public services, occupations, public procurement, "
+        "medicine, toxicity and children's emotions. Tasks were kept only if strong models still have headroom on them "
+        "and they separate models; multilingual tasks are evaluated on their French subsets only."
+    ),
+    contacts=["imenelydiaker"],
+)
+
 MTEB_DEU = Benchmark(
     name="MTEB(deu, v1)",
     aliases=["MTEB(deu)"],
