@@ -25,10 +25,13 @@ class ToxiFrenchClassification(AbsTaskClassification):
         dialect=[],
         sample_creation="found",
         bibtex_citation=r"""
-@article{delaval_toxifrench_2025,
+@misc{delaval_toxifrench_2025,
+  archiveprefix = {arXiv},
+  author = {Delaval, Axel and Yang, Shujian and Wang, Haicheng and Qiu, Han and Lu, Jialiang},
+  eprint = {2508.11281},
+  primaryclass = {cs.CL},
   title = {ToxiFrench: Benchmarking and Enhancing Language Models via CoT Fine-Tuning for French Toxicity Detection},
-  author = {Delaval, Axel},
-  journal = {arXiv preprint arXiv:2508.11281},
+  url = {https://arxiv.org/abs/2508.11281},
   year = {2025},
 }
 """,

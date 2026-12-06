@@ -29,9 +29,14 @@ class EmoTextToKidsEmotionClassification(AbsTaskClassification):
         sample_creation="found",
         bibtex_citation=r"""
 @inproceedings{etienne_emotion_2024,
+  address = {Bangkok, Thailand},
   author = {{\'E}tienne, Aline and Battistelli, Delphine and Lecorv{\'e}, Gw{\'e}nol{\'e}},
-  booktitle = {Proceedings of the 14th ACL Workshop on Computational Approaches to Subjectivity, Sentiment \& Social Media Analysis (WASSA)},
-  title = {Emotion Identification for French in Written Texts: Considering Modes of Emotion Expression as a Step Towards Text Complexity Analysis},
+  booktitle = {Proceedings of the 14th Workshop on Computational Approaches to Subjectivity, Sentiment, \& Social Media Analysis},
+  doi = {10.18653/v1/2024.wassa-1.14},
+  pages = {168--185},
+  publisher = {Association for Computational Linguistics},
+  title = {Emotion Identification for {F}rench in Written Texts: Considering Modes of Emotion Expression as a Step Towards Text Complexity Analysis},
+  url = {https://aclanthology.org/2024.wassa-1.14/},
   year = {2024},
 }
 """,

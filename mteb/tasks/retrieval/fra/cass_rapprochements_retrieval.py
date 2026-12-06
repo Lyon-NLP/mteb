@@ -28,7 +28,14 @@ class CassRapprochementsRetrieval(AbsTaskRetrieval):
         annotations_creators="expert-annotated",
         dialect=[],
         sample_creation="found",
-        bibtex_citation=None,
+        bibtex_citation=r"""
+@misc{courdecassation_rapprochements_2024,
+  author = {{Cour de cassation}},
+  title = {Training dataset for semantic textual similarity of French Court of cassation summaries},
+  url = {https://huggingface.co/datasets/Cour-de-cassation/ccass_rapprochements_sommaires_with_sources},
+  year = {2024},
+}
+""",
     )
 
     ignore_identical_ids = True

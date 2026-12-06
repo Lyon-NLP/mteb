@@ -28,5 +28,12 @@ class CassChamberClassification(AbsTaskClassification):
         annotations_creators="derived",
         dialect=[],
         sample_creation="found",
-        bibtex_citation=None,
+        bibtex_citation=r"""
+@misc{artefact_argimi_2025,
+  author = {{Artefact}},
+  title = {The {ArGiMi} French Jurisprudence Dataset},
+  url = {https://huggingface.co/datasets/artefactory/Argimi-Legal-French-Jurisprudence},
+  year = {2025},
+}
+""",
     )

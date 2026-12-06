@@ -28,9 +28,11 @@ class MORFITTMultilabelClassification(AbsTaskMultilabelClassification):
         sample_creation="machine-translated and verified",
         bibtex_citation=r"""
 @inproceedings{labrak_morfitt_2023,
-  title = {MORFITT : Un corpus multi-labels d'articles scientifiques fran{\c{c}}ais dans le domaine biom{\'e}dical},
-  author = {Labrak, Yanis and Rouvier, Mickael and Dufour, Richard},
+  author = {Labrak, Yanis and Rouvier, Micka{\"e}l and Dufour, Richard},
   booktitle = {Actes de CORIA-TALN 2023},
+  pages = {66--70},
+  title = {MORFITT : Un corpus multi-labels d'articles scientifiques fran{\c{c}}ais dans le domaine biom{\'e}dical},
+  url = {https://hal.science/hal-04131591},
   year = {2023},
 }
 """,

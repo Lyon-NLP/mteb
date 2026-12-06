@@ -29,5 +29,12 @@ class ServicePublicPassageRetrieval(AbsTaskRetrieval):
         annotations_creators="derived",
         dialect=[],
         sample_creation="found",
-        bibtex_citation=None,
+        bibtex_citation=r"""
+@misc{agentpublic_servicepublic_2025,
+  author = {{AgentPublic}},
+  title = {Service-Public.fr practical sheets dataset (Administrative Procedures)},
+  url = {https://huggingface.co/datasets/AgentPublic/service-public},
+  year = {2025},
+}
+""",
     )

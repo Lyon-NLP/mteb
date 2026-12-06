@@ -27,9 +27,12 @@ class MediQAlSubjectClassification(AbsTaskClassification):
         bibtex_citation=r"""
 @article{bazoge_mediqal_2026,
   author = {Bazoge, Adrien},
+  doi = {10.1038/s41597-026-06680-y},
   journal = {Scientific Data},
-  publisher = {Nature Publishing Group UK London},
+  pages = {356},
+  publisher = {Nature Publishing Group},
   title = {MediQAl: A French Medical Question Answering Dataset for Knowledge and Reasoning Evaluation},
+  volume = {13},
   year = {2026},
 }
 """,
