@@ -195,7 +195,6 @@ KNOWN_ISSUES: dict[str, list[str]] = {
         "LoTTE",
         "MELDAudioVideoZeroShot",
         "MELDVideoZeroShot",
-        "MELOOccupationRetrieval",  # one query is the job title "DJ"
         "MIRACLRetrieval",
         "MIRACLRetrievalHardNegatives",
         "MIRACLRetrievalHardNegatives.v2",

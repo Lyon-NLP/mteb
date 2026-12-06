@@ -13,7 +13,7 @@ class MELOOccupationRetrieval(AbsTaskRetrieval):
         reference="https://huggingface.co/datasets/Avature/MELO-Benchmark",
         dataset={
             "path": "lyon-nlp/mteb-fr-retrieval-melo-occupation-s2s",
-            "revision": "edb87c7a527cc1c56cb51b0df0ca4c460a9905cf",
+            "revision": "15145f642d7fbd1fca349eb3798a1f915159a642",
         },
         type="Retrieval",
         category="t2t",
